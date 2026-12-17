@@ -26,7 +26,7 @@ This unofficial installer builds a game folder offline from your own matching US
 
 | Input | Action |
 |---|---|
-| Start | Open or close inventory |
+| TRIMUI LOGO button | Open or close inventory |
 | L / R | Switch between Gear, Map and Items |
 | B in inventory | Save, Options and Mod Options |
 | Start + Select | Exit after saving |
