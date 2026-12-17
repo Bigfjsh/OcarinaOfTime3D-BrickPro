@@ -4,6 +4,15 @@
 
 This unofficial installer builds a game folder offline from your own matching USA dump. The download contains no ROM or player saves. It includes a recompiled title module, graphics cache, fonts, mod data and the Windows builder with its C# source. The GitHub source archives do not contain the installer.
 
+## ❤️ Support the Project
+
+If you enjoy playing the game, consider buying me a coffee
+
+| 🇻🇳 Bank Transfer | 🌎 PayPal | ☕ Gank |
+| :---: | :---: | :---: |
+| <img src="assets/donate/bank.png" width="150"> | <img src="assets/donate/paypal.png" width="150"> | <img src="assets/donate/gank.png" width="150"> |
+
+
 ## Chuẩn bị
 
 - PC Windows 64-bit có .NET Framework 4.x, trống ít nhất 1,5 GiB.
